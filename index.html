@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <!-- Site icon in PC -->
+    <!-- <link rel="icon" type="image/png" href="" /> -->
+    <!-- Bootstrap CSS File -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <!-- Fontawesome CSS File -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- Main CSS File -->
+    <link rel="stylesheet" href="css/index.css" />
+    <!-- Media CSS File -->
+    <link rel="stylesheet" href="css/media.css" />
+  </head>
+  <body>
+      
+    <section>
+      <div class="container d-flex flex-column justify-content-center align-items-center">
+        <!------- Start The Form ------->
+        <div class="d-flex p-5 rounded-5 flex-column justify-content-center text-info h-50 bg-black">
+
+
+          <!------- Start The Heading ------->
+          <h1 class="text-center border border-info p-3 rounded-pill mb-4">Smart Login System</h1>
+          <!------- End The Heading ------->
+
+
+        <!------- Start Email Input ------->
+          <div class="form-group">
+            <label for="loginEmail">Email address</label>
+            <input type="email" class="form-control" id="loginEmail" aria-describedby="emailHelp" placeholder="Enter email"/>
+            <div class="alert alert-danger p-1 my-1 d-none  ">
+              <p class="text-danger">Enter Valied Email</p>
+            </div>
+          </div>
+        <!------- End Email Input ------->
+
+
+        <!------- Start Password Input ------->
+          <div class="form-group">
+            <label for="loginPassword" class="mt-4">Password</label>
+            <input type="password" class="form-control" id="loginPassword" placeholder="Password" />
+            <div class="alert alert-danger p-1 my-1 d-none">
+              <p class="text-danger">Enter Valied Password</p>
+            </div>
+          </div>
+        <!------- End Password Input ------->
+
+
+        <!------- The Button For Form------->
+          <button onclick="loginUser()" id="loginButton" type="button" class="btn btn-outline-info my-5 rounded-pill">Login</button>
+        <!------- The Button For Form------->
+
+
+        <!------- To Signup Page ------->
+        <div class="text-center">
+          <p class=" fs-5">if You Don`t Have Account ?  <a class="text-decoration-none text-dark bg-info p-2 rounded-pill fw-bold px-4" href="pages/signup.html">SignUp</a></p>
+        </div>
+        <!------- To Signup Page ------->
+
+
+        </div>
+        <!------- End The Form ------->
+
+
+        
+      </div>
+    </section>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/index.js"></script>
+  </body>
+</html>

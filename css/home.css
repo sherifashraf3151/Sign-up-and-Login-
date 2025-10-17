@@ -1,0 +1,9 @@
+body {
+  background-color: #24353f;;
+}
+.container {
+  min-height: 100vh;
+}
+#logoutButton{
+  cursor: pointer;
+}

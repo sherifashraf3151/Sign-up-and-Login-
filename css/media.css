@@ -1,0 +1,41 @@
+/* Small phones */
+@media (min-width: 0px) and (max-width: 426px) {
+  html {
+    font-size: 10px !important;
+  }
+}
+
+/* Large phones / Small tablets */
+@media (min-width: 427px) and (max-width: 769px) {
+  html {
+    font-size: 14px !important;
+  }
+}
+
+/* Tablets / Small laptops */
+@media (min-width: 770px) and (max-width: 1025px) {
+  html {
+    font-size: 14px !important;
+  }
+}
+
+/* Medium laptops / Desktops */
+@media (min-width: 1026px) and (max-width: 1441px) {
+  html {
+    font-size: 16px !important;
+  }
+}
+
+/* Large desktops / Wide screens */
+@media (min-width: 1442px) and (max-width: 2561px) {
+  html {
+    font-size: 16px !important;
+  }
+}
+
+/* Ultra wide / 4K screens */
+@media (min-width: 2562px) {
+  html {
+    font-size: 20px !important;
+  }
+}

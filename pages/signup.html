@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign up</title>
+    <!-- Site icon in PC -->
+    <!-- <link rel="icon" type="image/png" href="" /> -->
+    <!-- Bootstrap CSS File -->
+    <link rel="stylesheet" href="../css/bootstrap.min.css" />
+    <!-- Fontawesome CSS File -->
+    <link rel="stylesheet" href="../css/all.min.css" />
+    <!-- Main CSS File -->
+    <link rel="stylesheet" href="../css/signup.css" />
+    <!-- Media CSS File -->
+    <link rel="stylesheet" href="../css/media.css" />
+  </head>
+  <body>
+      
+    <section>
+      <div class="container d-flex justify-content-center align-items-center">
+        <!------- Start The Form ------->
+        <div class="d-flex p-5 rounded-5 flex-column justify-content-center text-info h-50 bg-black">
+
+
+          <!------- Start The Heading ------->
+          <h1 class="text-center border border-info p-3 rounded-pill mb-4">Smart Login System</h1>
+          <!------- End The Heading ------->
+
+
+        <!------- Start Name Input ------->
+          <div class="form-group mb-4">
+            <label for="signupName">User Name</label>
+            <input oninput="regexSignup(this)" type="Text" class="form-control" id="signupName" aria-describedby="emailHelp" placeholder="Enter Your Name"/>
+            <div class="alert alert-danger p-1 my-1 d-none">
+              <p class="text-danger">User Name Must Have Betwen 3 and 20 Character </p>
+            </div>
+          </div>
+        <!------- End Name Input ------->
+
+
+        <!------- Start Email Input ------->
+          <div class="form-group">
+            <label for="signupEmail">Email address</label>
+            <input oninput="regexSignup(this)" type="email" class="form-control" id="signupEmail" aria-describedby="emailHelp" placeholder="Enter email"/>
+            <div class="alert alert-danger p-1 my-1 d-none  ">
+              <p class="text-danger">Enter Valied Email</p>
+            </div>
+          </div>
+        <!------- End Email Input ------->
+
+
+        <!------- Start Password Input ------->
+          <div class="form-group">
+            <label for="signupPassword" class="mt-4">Password</label>
+            <input oninput="regexSignup(this)" type="password" class="form-control" id="signupPassword" placeholder="Password" />
+            <div class="alert alert-danger p-1 my-1 d-none">
+              <p class="text-danger">Enter Valied Password Must be First Character is Capital(Upper Case) and Total Between 8 , 20 </p>
+            </div>
+          </div>
+        <!------- End Password Input ------->
+
+        
+        <!------- The Button For Form------->
+          <button onclick="createUser()" id="signupButton" type="submit" class="btn btn-outline-info my-5 rounded-pill">SignUp</button>
+        <!------- The Button For Form------->
+
+
+        <!------- To Login Page ------->
+        <div class="text-center">
+          <p class=" fs-5">if You Don`t Have Account ?  <a class="text-decoration-none text-dark bg-info p-2 rounded-pill fw-bold px-4" href="../index.html">Login</a></p>
+        </div>
+        <!------- To Login Page ------->
+
+
+        </div>
+        <!------- End The Form ------->
+      </div>
+    </section>
+
+    <script src="../js/bootstrap.bundle.min.js"></script>
+    <script src="../js/signup.js"></script>
+  </body>
+</html>
